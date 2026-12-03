@@ -12,6 +12,10 @@ venv/
 logs/*
 !logs/.gitkeep
 
+# Downloaded CIFAR-100 dataset
+/src/data/cifar-100-python/
+/src/data/cifar-100-python.tar.gz
+
 # Editor and OS files
 .vscode/
 .idea/

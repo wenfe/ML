@@ -67,6 +67,16 @@ pip install torch torchvision
 The notebook also downloads the MNIST dataset. Prediction plots sample from
 the first test batch; test accuracy values are percentages.
 
+## CNN notebook
+
+`src/CNN.ipynb` uses `src/helper_utils.py` for CIFAR-100 subsets and plots.
+Run it with `src` as its working directory so `import helper_utils` finds the
+module, and install PyTorch and torchvision as described above. The notebook
+downloads CIFAR-100 into `src/data`. Its validation set is the CIFAR-100 test
+split, and prediction plots use the first validation batch. The downloaded
+dataset and archive are ignored by Git and can be downloaded again by running
+the notebook.
+
 ## Tests
 
 ```powershell
